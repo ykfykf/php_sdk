@@ -26,7 +26,7 @@ jobs:
       - name: Extract Version
         id: version
         run: |
-          VERSION=$(grep -oP '"version"\s*:\s*"\K[^"]+' composer.json)
+          VERSION=$(grep -oP '"lasted"\s*:\s*"\K[^"]+' meta.json)
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "tag=v$VERSION" >> $GITHUB_OUTPUT
 
